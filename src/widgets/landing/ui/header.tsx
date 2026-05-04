@@ -43,7 +43,10 @@ export function Header() {
           ))}
         </nav>
 
-        <CTAButton className="min-w-fit px-3 text-[13px] sm:px-5 sm:text-sm" href="#get-started">
+        <CTAButton
+          className="min-w-fit whitespace-nowrap text-[13px] sm:text-sm"
+          href="/onboarding"
+        >
           {primaryCta}
         </CTAButton>
       </Container>

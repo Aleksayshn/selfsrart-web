@@ -44,6 +44,18 @@ Use a high-converting SaaS landing page style:
 - Do not use stock-photo testimonials.
 - Do not use generic SaaS copy.
 
+Follow:
+
+- Separation of concerns
+- SRP for components
+- Separate API logic from UI (use services/hooks)
+- modern patterns.
+
+Avoid:
+large components (over 200–300 lines)
+mixing business logic and UI
+duplicated logic
+
 ## CTA rule
 
 Primary CTA must always be:

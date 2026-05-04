@@ -1,14 +1,6 @@
 export const primaryCta = "Get my setup plan";
 export const finalCta = "Get my Irish setup plan";
 
-export const heroChecklist = [
-  "Confirm tax residency",
-  "Register as self-employed",
-  "Check VAT threshold",
-  "Issue your first invoice",
-  "Set annual return reminder",
-];
-
 export const sources = [
   "Revenue.ie",
   "CRO.ie",
